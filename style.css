@@ -1,0 +1,188 @@
+/* --- Pengaturan Global & Body --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    /* Latar belakang halaman (di luar kotak konten) */
+    /* Warna abu-abu yang sangat muda dan bersih */
+    background-color: #e3e6e9; 
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6; 
+    
+    /* Warna teks utama (hitam yang sangat gelap, tidak pekat) */
+    color: #212529; 
+    
+    margin: 40px auto; 
+    max-width: 900px; 
+    
+    /* Padding ditambah agar lebih "premium" dan lega */
+    padding: 40px; 
+    
+    border-radius: 12px; 
+    background-color: #adabda; 
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06); 
+}
+
+/* --- Transisi Halus untuk Interaksi --- */
+a img video {
+    transition: all 0.3s ease;
+}
+
+/* --- Bagian 1: Header (Profil & Foto) --- */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 30px; 
+    
+    /* Border yang lebih soft */
+    border-bottom: 1px solid #dee2e6;
+}
+
+.profile {
+    flex: 1; 
+}
+
+.profile h1 {
+    margin-bottom: 15px;
+    font-weight: 700; 
+    color: #111; 
+}
+
+.profile h3 {
+    line-height: 1.5; 
+    font-weight: 400; 
+    font-size: 1em; 
+    
+    /* Warna abu-abu profesional untuk info sekunder */
+    color: #495057; 
+}
+
+.photo {
+    flex-basis: 200px; 
+    flex-shrink: 0; 
+}
+
+.photo img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 100px; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5); 
+}
+
+/* --- Bagian 2: Biografi --- */
+.biography {
+    /* Padding disamakan dengan body */
+    padding: 40px 0; 
+    border-bottom: 1px solid #dee2e6;
+    margin-bottom: 40px; 
+    
+    /* Line-height ditambah agar paragraf lebih mudah dibaca */
+    line-height: 1.8; 
+    
+    /* Warna teks paragraf dibuat sedikit lebih terang dari judul */
+    color: #495057;
+}
+
+
+/* --- PERUBAHAN UTAMA DI BAWAH INI --- */
+
+/* --- Bagian 3: Footer (Layout Baru) --- */
+.footer {
+    display: flex;
+    
+    /* flex-wrap: wrap; adalah kunci agar item bisa pindah baris */
+    flex-wrap: wrap; 
+    
+    /* Jarak antar semua item di footer */
+    gap: 30px; 
+}
+
+/* --- Bagian 3.1: Video (Layout Baru) --- */
+.video {
+    /* Kunci: Video mengambil 100% lebar, mendorong item lain ke bawah */
+    flex-basis: 100%; 
+    
+    /* Hapus flex: 1 agar tidak bersaing lebar dengan .ft & .sosmed */
+}
+
+.video video {  
+    width: 100%; 
+    aspect-ratio: 16/9;
+    border-radius: 12px; 
+    outline: none; 
+}
+
+/* --- Bagian 3.2: Galeri Foto (Layout Baru) --- */
+.ft {
+    /* Kunci: Mengisi setengah ruang yang tersisa */
+    flex: 1; 
+    
+    /* Beri lebar minimum agar rapi saat mengecil */
+    min-width: 300px; 
+
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 10px; 
+}
+
+.ft img {
+    width: 100%; 
+    /* height: 100px;  */
+    object-fit: cover;
+    border-radius: 10px; 
+    cursor: pointer; 
+    aspect-ratio: 1/1;
+}
+
+.ft img:hover {
+    transform: scale(1.07);
+    opacity: 0.85;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* --- Bagian 3.3: Social Media (Layout Baru) --- */
+.sosmed {
+    /* Kunci: Mengisi setengah ruang yang tersisa */
+    flex: 1; 
+    
+    /* Beri lebar minimum agar rapi saat mengecil */
+    min-width: 300px; 
+    
+    /* Hapus padding & border kiri, 'gap' sudah menangani jarak */
+    padding-left: 0;
+    border-left: none; 
+}
+
+.sosmed h4 {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+.sosmed a {
+    display: block; 
+    margin-bottom: 10px;
+    text-decoration: none;
+    
+    /* WARNA BARU: Biru-teal tua yang "manly" dan "soft" */
+    color: #005f73; 
+    
+    font-weight: 600; 
+}
+
+.sosmed a:hover {
+    /* Warna hover yang lebih gelap */
+    color: #004c5c; 
+    
+    padding-left: 5px; 
+    text-decoration: underline;
+}
